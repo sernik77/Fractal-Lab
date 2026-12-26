@@ -28,7 +28,7 @@ sudo pacman -S glfw-x11 glew mesa base-devel git
 Clone this repository and the required Dear ImGui submodule (Docking branch):
 
 ```bash
-git clone https://github.com/serainox420/Fractal-Lab.git && cd Fractal-Lab
+git clone https://github.com/sernik77/Fractal-Lab.git && cd Fractal-Lab
 ```
 
 Get dependencies (imgui) & build
